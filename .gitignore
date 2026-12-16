@@ -1,0 +1,9 @@
+# Derleme çıktısı
+out/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
